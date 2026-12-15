@@ -2,7 +2,7 @@
 
 **Last updated:** December 15, 2026  
 **App Name:** MyJDownloader Mobile  
-**Android Application ID:** `de.haizz94.myjdownloader.mobile`
+**Android Application ID:** `de.haizz4194.myjdownloader.mobile`
 
 MyJDownloader Mobile is an unofficial third-party remote-control client for JDownloader 2 on Android. It is not affiliated with, sponsored by, or endorsed by AppWork GmbH.
 
